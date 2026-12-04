@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Products | Next Generations</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+            <h2>NEXT GENERATIONS</h2>
+            <p class="admin-label">ADMIN PANEL</p>
+
+            <nav>
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a class="active" href="admin-products.html">Products</a>
+                <a href="admin-orders.html">Orders</a>
+                <a href="admin-users.html">Users</a>
+                <a href="admin-categories.html">Categories</a>
+                <a href="../index.html">View Store</a>
+            </nav>
+        </aside>
+
+        <main class="admin-main">
+
+            <header class="admin-topbar">
+                <h1>Manage Products</h1>
+            </header>
+
+            <section class="admin-section">
+
+                <h2>Add New Product</h2>
+
+                <form id="product-form" class="admin-form">
+
+                    <input type="text" id="product-name"
+                        placeholder="Product Name" required>
+
+                    <select id="product-category" required>
+                        <option value="">Select Category</option>
+                        <option value="Clothing">Clothing</option>
+                        <option value="Shoes">Shoes</option>
+                        <option value="Watches">Watches</option>
+                        <option value="Accessories">Accessories</option>
+                    </select>
+
+                    <input type="number" id="product-price"
+                        placeholder="Price (Rs.)" min="1" required>
+
+                    <input type="url" id="product-image"
+                        placeholder="Product Image URL" required>
+
+                    <input type="text" id="product-tag"
+                        placeholder="Product Tag (Optional)">
+
+                    <button type="submit" class="admin-button">
+                        ADD PRODUCT
+                    </button>
+
+                    <button type="button" id="cancel-edit"
+                        class="admin-button secondary-button" hidden>
+                        CANCEL EDIT
+                    </button>
+
+                    <p id="product-message"></p>
+                </form>
+
+            </section>
+
+            <section class="admin-section">
+                <h2>Product List</h2>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Product</th>
+                                <th>Category</th>
+                                <th>Price</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="products-table"></tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/admin.js"></script>  
+</body>
+</html>

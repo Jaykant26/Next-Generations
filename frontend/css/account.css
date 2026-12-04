@@ -1,0 +1,157 @@
+
+.account-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    border-bottom: 1px solid #ddd;
+}
+
+.account-header a {
+    text-decoration: none;
+    color: #111;
+    font-size: 13px;
+    font-weight: bold;
+    margin-left: 18px;
+}
+
+.account-header .logo {
+    font-size: 21px;
+    letter-spacing: 1px;
+    margin-left: 0;
+}
+
+.account-container {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.account-container h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.account-container > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.account-card {
+    border: 1px solid #ddd;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.account-card label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 18px 0 8px;
+}
+
+.account-card input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+.account-card input:focus {
+    border-color: #111;
+}
+
+.account-card input:disabled {
+    background: #eee;
+    color: #666;
+}
+
+.account-button,
+.logout-button {
+    padding: 14px 22px;
+    margin-top: 20px;
+    background: #111;
+    color: white;
+    border: 1px solid #111;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.account-button:hover,
+.logout-button:hover {
+    background: white;
+    color: #111;
+}
+
+.account-message {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.order-card {
+    border: 1px solid #ddd;
+    padding: 22px;
+    margin-bottom: 18px;
+}
+
+.order-card h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.order-card p {
+    font-size: 14px;
+    color: #555;
+    margin: 8px 0;
+}
+
+.order-card a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #111;
+    font-weight: bold;
+}
+
+.empty-orders {
+    border: 1px solid #ddd;
+    padding: 35px;
+    text-align: center;
+    color: #666;
+}
+
+#tracking-result {
+    margin-top: 25px;
+}
+
+.tracking-card {
+    border: 1px solid #ddd;
+    padding: 25px;
+}
+
+.tracking-card p {
+    margin: 12px 0;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .account-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .account-header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .account-header nav a {
+        margin: 0;
+    }
+
+    .account-container {
+        margin: 30px auto;
+    }
+}

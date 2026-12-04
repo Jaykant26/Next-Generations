@@ -1,0 +1,233 @@
+
+.info-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    border-bottom: 1px solid #ddd;
+}
+
+.info-header a {
+    color: #111;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+.info-header .logo {
+    font-size: 21px;
+    letter-spacing: 1px;
+    margin-left: 0;
+}
+
+.info-container {
+    max-width: 1100px;
+    margin: 55px auto;
+    padding: 20px;
+}
+
+.about-hero,
+.page-heading {
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 35px;
+}
+
+.about-hero h1,
+.page-heading h1 {
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.about-hero p,
+.page-heading p {
+    color: #666;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.info-section {
+    margin: 35px 0;
+}
+
+.info-section h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.info-section p {
+    color: #555;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.info-card {
+    border: 1px solid #ddd;
+    padding: 22px;
+}
+
+.info-card h3 {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.info-button {
+    display: inline-block;
+    padding: 14px 24px;
+    background: #111;
+    color: white;
+    border: 1px solid #111;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.info-button:hover {
+    background: white;
+    color: #111;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 30px;
+}
+
+.contact-form {
+    border: 1px solid #ddd;
+    padding: 25px;
+}
+
+.contact-form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #111;
+}
+
+.form-status {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.faq-list details {
+    border-bottom: 1px solid #ddd;
+    padding: 20px 5px;
+}
+
+.faq-list summary {
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-list details p {
+    color: #666;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+.legal-content {
+    max-width: 900px;
+}
+
+.info-footer {
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid #ddd;
+    font-size: 12px;
+    color: #666;
+}
+
+.error-container {
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.error-container h1 {
+    font-size: 110px;
+    line-height: 1;
+}
+
+.error-container h2 {
+    margin: 15px 0;
+}
+
+.error-container p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+@media (max-width: 750px) {
+    .info-header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .info-header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .info-header nav a {
+        margin: 0;
+    }
+
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero h1,
+    .page-heading h1 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 450px) {
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .error-container h1 {
+        font-size: 80px;
+    }
+}

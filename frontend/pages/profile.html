@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | Next Generations</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/account.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        FREE SHIPPING ON ORDERS ABOVE RS. 5,000
+    </div>
+
+    <header class="account-header">
+        <a href="../index.html" class="logo">NEXT GENERATIONS</a>
+        <nav>
+            <a href="../index.html">HOME</a>
+            <a href="../shop.html">SHOP</a>
+            <a href="my-orders.html">MY ORDERS</a>
+        </nav>
+    </header>
+
+    <main class="account-container">
+        <h1>MY PROFILE</h1>
+        <p>Manage your personal information.</p>
+
+        <form id="profile-form" class="account-card">
+            <label>Full Name</label>
+            <input type="text" id="profile-name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="profile-email" disabled>
+
+            <label>Phone Number</label>
+            <input type="tel" id="profile-phone" required>
+
+            <button type="submit" class="account-button">SAVE CHANGES</button>
+            <p id="profile-message" class="account-message"></p>
+        </form>
+
+        <button id="logout-button" class="logout-button">LOG OUT</button>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results | Next Generations</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/search.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        FREE SHIPPING ON ORDERS ABOVE RS. 5,000
+    </div>
+
+    <header class="search-header">
+        <a href="../index.html" class="logo">NEXT GENERATIONS</a>
+
+        <nav>
+            <a href="../index.html">HOME</a>
+            <a href="../shop.html">SHOP</a>
+            <a href="../shop.html?category=Clothing">CLOTHING</a>
+            <a href="../shop.html?category=Shoes">SHOES</a>
+            <a href="../shop.html?category=Watches">WATCHES</a>
+            <a href="../shop.html?category=Accessories">ACCESSORIES</a>
+        </nav>
+
+        <div class="header-icons">
+            <a href="../index.html" aria-label="Home">
+                <i class="fa-solid fa-house"></i>
+            </a>
+            <a href="../index.html#cart" aria-label="Cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="search-page">
+
+        <div class="breadcrumb">
+            <a href="../index.html">Home</a> /
+            <span>Search Results</span>
+        </div>
+
+        <section class="search-heading">
+            <p class="section-label">FIND YOUR STYLE</p>
+            <h1>SEARCH RESULTS</h1>
+
+            <form id="search-form" class="search-form">
+                <input
+                    type="search"
+                    id="search-input"
+                    placeholder="Search products..."
+                    required
+                >
+                <button type="submit">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    SEARCH
+                </button>
+            </form>
+
+            <p id="search-message">Showing search results</p>
+        </section>
+
+        <section class="search-results-section">
+
+            <div class="results-toolbar">
+                <p id="product-count">0 products found</p>
+
+                <select id="sort-products">
+                    <option value="featured">Sort: Featured</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+            </div>
+
+            <div id="search-products" class="product-grid"></div>
+
+            <div id="no-results" class="no-results" hidden>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <h2>NO PRODUCTS FOUND</h2>
+                <p>Try searching with another product name or category.</p>
+                <a href="../shop.html">CONTINUE SHOPPING</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="search-footer">
+        <p>© 2026 NEXT GENERATIONS. ALL RIGHTS RESERVED.</p>
+        <a href="../index.html">BACK TO HOME</a>
+    </footer>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/search.js"></script>
+</body>
+</html>

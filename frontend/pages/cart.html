@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | Next Generations</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/cart.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        FREE SHIPPING ON ORDERS ABOVE RS. 5,000
+    </div>
+
+    <header class="cart-header">
+        <a href="../index.html" class="cart-logo">NEXT GENERATIONS</a>
+
+        <nav>
+            <a href="../index.html">HOME</a>
+            <a href="../shop.html">SHOP</a>
+            <a href="../shop.html?category=Clothing">CLOTHING</a>
+            <a href="../shop.html?category=Shoes">SHOES</a>
+            <a href="../shop.html?category=Watches">WATCHES</a>
+            <a href="../shop.html?category=Accessories">ACCESSORIES</a>
+        </nav>
+
+        <a href="cart.html" class="cart-icon">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cart-count">0</span>
+        </a>
+    </header>
+
+    <main class="cart-page">
+
+        <div class="breadcrumb">
+            <a href="../index.html">Home</a> / Shopping Cart
+        </div>
+
+        <h1>YOUR SHOPPING CART</h1>
+        <p class="cart-subtitle">Review your selected products before checkout.</p>
+
+        <div class="cart-layout">
+
+            <section class="cart-products">
+                <div class="cart-table-heading">
+                    <h2>YOUR ITEMS</h2>
+                    <span id="item-count">0 ITEMS</span>
+                </div>
+
+                <div id="cart-items"></div>
+
+                <a href="../shop.html" class="continue-shopping">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    CONTINUE SHOPPING
+                </a>
+            </section>
+
+            <aside class="cart-summary">
+                <h2>ORDER SUMMARY</h2>
+
+                <div class="coupon-area">
+                    <label for="coupon-code">DISCOUNT CODE</label>
+
+                    <div class="coupon-input">
+                        <input type="text" id="coupon-code"
+                            placeholder="Enter coupon code">
+                        <button id="apply-coupon">APPLY</button>
+                    </div>
+
+                    <p id="coupon-message"></p>
+                </div>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">Rs. 0</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span id="cart-shipping">Rs. 0</span>
+                </div>
+
+                <div class="summary-row discount-row">
+                    <span>Discount</span>
+                    <span id="cart-discount">Rs. 0</span>
+                </div>
+
+                <div class="summary-total">
+                    <strong>Total</strong>
+                    <strong id="cart-total">Rs. 0</strong>
+                </div>
+
+                <button id="checkout-btn" class="checkout-button">
+                    PROCEED TO CHECKOUT
+                </button>
+
+                <p class="shipping-note">
+                    <i class="fa-solid fa-truck"></i>
+                    Free shipping on orders above Rs. 5,000
+                </p>
+
+                <p class="secure-note">
+                    <i class="fa-solid fa-lock"></i>
+                    Secure checkout
+                </p>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="cart-footer">
+        <p>© 2026 NEXT GENERATIONS. ALL RIGHTS RESERVED.</p>
+        <a href="../index.html">BACK TO HOME</a>
+    </footer>
+
+    <script src="../js/cart.js"></script>
+</body>
+</html>

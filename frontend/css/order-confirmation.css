@@ -1,0 +1,138 @@
+
+.confirmation-container {
+    max-width: 850px;
+    margin: 70px auto;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 25px;
+    border: 2px solid #111;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+}
+
+.confirmation-container h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.confirmation-message {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.order-summary {
+    border: 1px solid #ddd;
+    padding: 25px;
+    margin: 25px 0;
+    text-align: left;
+}
+
+.order-summary h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.order-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.order-info p,
+.order-item p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.order-items {
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.order-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 19px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.confirmation-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 14px 24px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border: 1px solid #111;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #111;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: white;
+    color: #111;
+}
+
+.secondary-btn {
+    background: white;
+    color: #111;
+}
+
+.secondary-btn:hover {
+    background: #111;
+    color: white;
+}
+
+.no-order {
+    padding: 30px;
+    border: 1px solid #ddd;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .confirmation-container {
+        margin: 35px auto;
+    }
+
+    .confirmation-container h1 {
+        font-size: 23px;
+    }
+
+    .order-info {
+        grid-template-columns: 1fr;
+    }
+
+    .order-summary {
+        padding: 18px;
+    }
+}

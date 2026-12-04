@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wishlist | Next Generations</title>
+    <link rel="stylesheet" href="../css/wishlist.css">
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        FREE SHIPPING ON ORDERS ABOVE RS. 5,000
+    </div>
+
+    <!-- HEADER -->
+    <header class="main-header">
+        <a href="../index.html" class="logo">NEXT GENERATIONS</a>
+
+        <button id="menu-btn" class="menu-btn">☰</button>
+
+        <nav class="nav-links">
+            <a href="../index.html">HOME</a>
+            <a href="../shop.html">SHOP</a>
+            <a href="../shop.html?category=Clothing">CLOTHING</a>
+            <a href="../shop.html?category=Shoes">SHOES</a>
+            <a href="../shop.html?category=Watches">WATCHES</a>
+            <a href="../shop.html?category=Accessories">ACCESSORIES</a>
+        </nav>
+
+        <div class="nav-icons">
+            <a href="search.html">SEARCH</a>
+            <a href="wishlist.html">WISHLIST</a>
+            <a href="cart.html">CART (<span id="cart-count">0</span>)</a>
+        </div>
+    </header>
+
+    <!-- PAGE TITLE -->
+    <section class="wishlist-heading">
+        <h1>MY WISHLIST</h1>
+        <p>YOUR SAVED FAVOURITES</p>
+    </section>
+
+    <!-- WISHLIST PRODUCTS -->
+    <main class="wishlist-container">
+        <div id="wishlist-products" class="wishlist-grid"></div>
+
+        <div id="empty-wishlist" class="empty-wishlist" hidden>
+            <h2>Your wishlist is empty</h2>
+            <p>Explore our collection and save your favourite products.</p>
+            <a href="../shop.html" class="continue-shopping">
+                CONTINUE SHOPPING
+            </a>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>NEXT GENERATIONS</h2>
+                <p>Modern fashion essentials for everyday style.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>SHOP</h3>
+                <a href="../shop.html?category=Clothing">Clothing</a>
+                <a href="../shop.html?category=Shoes">Shoes</a>
+                <a href="../shop.html?category=Watches">Watches</a>
+                <a href="../shop.html?category=Accessories">Accessories</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>HELP</h3>
+                <a href="contact.html">Contact Us</a>
+                <a href="faq.html">FAQs</a>
+                <a href="terms.html">Terms & Conditions</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Next Generations. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/wishlist.js"></script>
+
+</body>
+</html>

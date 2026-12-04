@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Next Generations</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/checkout.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        FREE SHIPPING ON ORDERS ABOVE RS. 5,000
+    </div>
+
+    <header class="checkout-header">
+        <a href="../index.html" class="checkout-logo">NEXT GENERATIONS</a>
+        <a href="cart.html" class="back-to-cart">
+            <i class="fa-solid fa-arrow-left"></i> BACK TO CART
+        </a>
+    </header>
+
+    <main class="checkout-page">
+
+        <div class="breadcrumb">
+            <a href="../index.html">Home</a> /
+            <a href="cart.html">Cart</a> /
+            Checkout
+        </div>
+
+        <h1>CHECKOUT</h1>
+        <p class="checkout-subtitle">Complete your details to place your order.</p>
+
+        <form id="checkout-form">
+
+            <div class="checkout-layout">
+
+                <section class="checkout-details">
+
+                    <div class="checkout-section">
+                        <h2>01. CONTACT INFORMATION</h2>
+
+                        <div class="form-group">
+                            <label for="customer-name">Full Name *</label>
+                            <input type="text" id="customer-name" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customer-email">Email Address *</label>
+                                <input type="email" id="customer-email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="customer-phone">Phone Number *</label>
+                                <input type="tel" id="customer-phone"
+                                    placeholder="03XXXXXXXXX"
+                                    pattern="03[0-9]{9}" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="checkout-section">
+                        <h2>02. DELIVERY ADDRESS</h2>
+
+                        <div class="form-group">
+                            <label for="address">Complete Address *</label>
+                            <textarea id="address" rows="3" required></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City *</label>
+                                <input type="text" id="city" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="postal-code">Postal Code</label>
+                                <input type="text" id="postal-code">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="order-notes">Order Notes (Optional)</label>
+                            <textarea id="order-notes" rows="2"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="checkout-section">
+                        <h2>03. SHIPPING METHOD</h2>
+
+                        <label class="payment-option">
+                            <input type="radio" name="shipping"
+                                value="standard" checked>
+                            <span>
+                                <strong>Standard Delivery</strong>
+                                <small>Delivery in 3–5 business days</small>
+                            </span>
+                        </label>
+                    </div>
+
+                    <div class="checkout-section">
+                        <h2>04. PAYMENT METHOD</h2>
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment"
+                                value="Cash on Delivery" checked>
+                            <span>
+                                <strong>Cash on Delivery</strong>
+                                <small>Pay when your order arrives.</small>
+                            </span>
+                        </label>
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment"
+                                value="Online Payment">
+                            <span>
+                                <strong>Online Payment (Demo)</strong>
+                                <small>Demo option only. No real payment will be processed.</small>
+                            </span>
+                        </label>
+
+                        <p class="payment-note">
+                            This is a demonstration checkout. No actual payment
+                            gateway is connected.
+                        </p>
+                    </div>
+
+                </section>
+
+                <aside class="checkout-summary">
+                    <h2>YOUR ORDER</h2>
+
+                    <div id="checkout-items"></div>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="checkout-subtotal">Rs. 0</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span id="checkout-shipping">Rs. 0</span>
+                    </div>
+
+                    <div class="summary-total">
+                        <strong>Total</strong>
+                        <strong id="checkout-total">Rs. 0</strong>
+                    </div>
+
+                    <button type="submit" id="place-order-btn">
+                        PLACE ORDER
+                    </button>
+
+                    <p class="secure-message">
+                        <i class="fa-solid fa-lock"></i>
+                        Secure demo checkout
+                    </p>
+                </aside>
+
+            </div>
+
+        </form>
+
+    </main>
+
+    <footer class="checkout-footer">
+        <p>© 2026 NEXT GENERATIONS. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/checkout.js"></script>
+</body>
+</html>

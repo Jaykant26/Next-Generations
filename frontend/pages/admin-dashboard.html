@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Next Generations</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+            <h2>NEXT GENERATIONS</h2>
+            <p class="admin-label">ADMIN PANEL</p>
+
+            <nav>
+                <a class="active" href="admin-dashboard.html">Dashboard</a>
+                <a href="admin-products.html">Products</a>
+                <a href="admin-orders.html">Orders</a>
+                <a href="admin-users.html">Users</a>
+                <a href="admin-categories.html">Categories</a>
+                <a href="admin-contact.html">Contact Messages</a>
+                <a href="../index.html">View Store</a>
+            </nav>
+        </aside>
+
+        <main class="admin-main">
+
+            <header class="admin-topbar">
+                <h1>Dashboard</h1>
+                <span>Administrator</span>
+            </header>
+
+            <section class="admin-stats">
+
+                <div class="stat-card">
+                    <p>Total Products</p>
+                    <h2 id="total-products">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Total Orders</p>
+                    <h2 id="total-orders">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Total Users</p>
+                    <h2 id="total-users">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Total Revenue</p>
+                    <h2 id="total-revenue">Rs. 0</h2>
+                </div>
+
+            </section>
+
+            <section class="admin-section">
+                <h2>Recent Orders</h2>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Total</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recent-orders"></tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Order | Next Generations</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/account.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        FREE SHIPPING ON ORDERS ABOVE RS. 5,000
+    </div>
+
+    <header class="account-header">
+        <a href="../index.html" class="logo">NEXT GENERATIONS</a>
+        <nav>
+            <a href="../index.html">HOME</a>
+            <a href="../shop.html">SHOP</a>
+            <a href="my-orders.html">MY ORDERS</a>
+        </nav>
+    </header>
+
+    <main class="account-container">
+        <h1>TRACK YOUR ORDER</h1>
+        <p>Enter your order ID to check its current status.</p>
+
+        <form id="tracking-form" class="account-card">
+            <label>Order ID</label>
+            <input type="text" id="tracking-id" placeholder="Example: NG123456" required>
+            <button type="submit" class="account-button">TRACK ORDER</button>
+        </form>
+
+        <div id="tracking-result"></div>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/orders.js"></script>
+</body>
+</html>
